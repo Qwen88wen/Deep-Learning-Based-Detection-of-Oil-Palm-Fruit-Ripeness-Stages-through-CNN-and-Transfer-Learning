@@ -1,0 +1,73 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: >-
+  Deep Learning Based Detection of Oil Palm Fruit Ripeness
+  Stages through CNN and Transfer Learning
+message: >-
+  If you use this software or dataset, please cite it using
+  the metadata from this file.
+type: software
+authors:
+  - given-names: Your
+    family-names: Name
+    email: your.email@example.com
+    affiliation: Your Institution
+repository-code: 'https://github.com/yourusername/your-repo'
+abstract: >-
+  A deep learning-based system for detecting oil palm fruit
+  ripeness stages using Convolutional Neural Networks (CNN)
+  and Transfer Learning techniques. The system classifies oil
+  palm fruits into five ripeness categories: immature,
+  partially ripe, fully ripe, overripe, and decayed.
+keywords:
+  - oil palm
+  - fruit ripeness detection
+  - deep learning
+  - CNN
+  - transfer learning
+  - computer vision
+  - image classification
+  - agriculture
+  - precision agriculture
+license: MIT
+version: 1.0.0
+date-released: '2025-01-01'
+
+# Dataset Citation
+# Please update with actual Mendeley Data information
+references:
+  - type: dataset
+    title: >-
+      An Ordinal Dataset for Ripeness Level Classification in
+      Oil Palm Fruit Quality Grading
+    authors:
+      - family-names: "[Author Last Name]"
+        given-names: "[Author First Name]"
+      # Add more authors as needed
+    year: "[YEAR]"
+    publisher: "Mendeley Data"
+    version: "[VERSION]"
+    doi: "[INSERT-MENDELEY-DOI-HERE]"
+    url: "[INSERT-MENDELEY-DATA-URL-HERE]"
+    abstract: >-
+      Dataset containing images of oil palm fruits at different
+      ripeness stages for classification and quality grading
+      purposes. The dataset includes five classes: immature,
+      partially ripe, fully ripe, overripe, and decayed.
+    keywords:
+      - oil palm fruit
+      - ripeness classification
+      - ordinal dataset
+      - quality grading
+      - image dataset
+
+# Instructions for updating this file:
+# 1. Replace all placeholders in square brackets [PLACEHOLDER] with actual values
+# 2. Update the Mendeley Data DOI (typically in format: 10.17632/xxxxx.v1)
+# 3. Update the Mendeley Data URL (typically: https://data.mendeley.com/datasets/xxxxx/1)
+# 4. Add actual author names and affiliations
+# 5. Update repository URL if different
+# 6. Adjust dates and version numbers as appropriate
+# 7. Remove these instruction comments before final commit
