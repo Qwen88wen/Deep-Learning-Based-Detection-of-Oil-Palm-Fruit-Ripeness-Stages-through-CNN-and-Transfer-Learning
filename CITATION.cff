@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite both the dataset and the original paper."
+type: dataset
+title: "Oil Palm Fruit Ripeness Dataset"
+authors:
+  - family-names: "Kamal"
+    given-names: "Imam Mustafa"
+  - family-names: "Solichin"
+    given-names: "Mochammad"
+  - family-names: "Latifah"
+    given-names: "Nurahmi"
+  - family-names: "Azis"
+    given-names: "Natawijaya"
+  - family-names: "Kalili"
+    given-names: "Muhammad"
+version: 1
+date-released: 2024
+doi: 10.17632/424y96m6sw.1
+url: "https://data.mendeley.com/datasets/424y96m6sw/1"
+repository-code: "https://github.com/Qwen88wen/Deep-Learning-Based-Detection-of-Oil-Palm-Fruit-Ripeness-Stages-through-CNN-and-Transfer-Learning"
+keywords:
+  - oil palm
+  - fruit ripeness
+  - deep learning
+  - CNN
+  - transfer learning
+  - image classification
+license: CC-BY-4.0
