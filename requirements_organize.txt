@@ -1,0 +1,2 @@
+# Requirements for organize_dataset.py
+tqdm>=4.65.0
